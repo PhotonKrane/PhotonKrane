@@ -47,6 +47,18 @@
     <a href="https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html">
       <img hspace="16" align="center" alt="BashMy" height="50px" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg"/>
     </a>
+    <a href="https://laravel.com/php/docs">
+      <img hspace="16" align="center" alt="PHPMy" height="50px" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"/>
+    </a>
+    <a href="https://www.php.net/docs.php">
+      <img hspace="16" align="center" alt="LaravelMy" height="50px" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"/>
+    </a>
+    <a href="https://mariadb.org/documentation/">
+      <img hspace="16" align="center" alt="MariaMy" height="50px" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg"/>
+    </a>
+    <a href="https://mariadb.org/documentation/">
+      <img hspace="16" align="center" alt="MariaMy" height="50px" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg"/>
+    </a>
   </div>
 
 ##
