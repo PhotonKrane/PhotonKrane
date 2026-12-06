@@ -70,12 +70,18 @@ I organized my stack between what I use for **Automation/Embedded** and **Web/Mo
 #### 💻 Web, Mobile & Data Development
 <p>
   <a href="https://kotlinlang.org/docs/home.html" target="_blank"><img alt="Kotlin" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" /></a>
+  <a href="https://developer.android.com/studio" target="_blank"><img alt="Android Studio" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" /></a>
   <a href="https://www.php.net/docs.php" target="_blank"><img alt="PHP" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" /></a>
   <a href="https://laravel.com/docs" target="_blank"><img alt="Laravel" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img alt="JavaScript" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img alt="HTML5" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/></a>
   <a href="https://devdocs.io/css/" target="_blank"><img alt="CSS3" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/></a>
+  <a href="https://tailwindcss.com/docs" target="_blank"><img alt="Tailwind CSS" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" /></a>
+  <a href="https://dev.mysql.com/doc/" target="_blank"><img alt="MySQL" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" /></a>
   <a href="https://mariadb.org/documentation/" target="_blank"><img alt="MariaDB" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg"/></a>
+  <a href="https://firebase.google.com/docs" target="_blank"><img alt="Firebase" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" /></a>
+  <a href="https://learn.microsoft.com/power-bi/" target="_blank"><img alt="Power BI" height="45" width="45" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" /></a>
+  <a href="https://git-scm.com/docs" target="_blank"><img alt="Git" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /></a>
   <a href="https://laragon.org/docs/" target="_blank"><img alt="Laragon" height="45" width="45" src="https://cdn.simpleicons.org/laragon/0E83CD"/></a>
 </p>
 
