@@ -35,11 +35,21 @@ Minha trajetória começou no **mundo físico** — lidando com controle, sensor
 
 ### ⭐ Projetos Principais
 
+#### ⚙️ Como Mecatrônico
 - **💊 [MedicaBox_TCC](https://github.com/PhotonKrane/MedicaBox_TCC)** — Meu TCC do curso técnico em Mecatrônica: uma caixa organizadora de medicamentos com controle, sensores e aplicativo. **C++ / ESP32 / Arduino**
-- **🛡️ [Sentinel_Project](https://github.com/PhotonKrane/Sentinel_Project)** — Meu primeiro site full-stack para um negócio, do backend ao frontend. **PHP / Laravel / Blade**
-- **🔐 [Lockam-Site](https://github.com/PhotonKrane/Lockam-Site) + [Lockam-Firmware](https://github.com/PhotonKrane/Lockam-Firmware)** — Projeto pessoal de ponta a ponta: site e firmware conectados. **Blade / C++**
-- **🌊 [AlertEnchentes](https://github.com/PhotonKrane/AlertEnchentes)** — Projeto para a Cientek, feira de ciências, sobre alerta de enchentes. **Kotlin**
+- **🔐 [Lockam-Firmware](https://github.com/PhotonKrane/Lockam-Firmware)** — Firmware do projeto pessoal Lockam, conectado ao Lockam-Site. **C++**
 - **💡 [Blink_Test](https://github.com/PhotonKrane/Blink_Test)** — Um retorno aos sistemas embarcados, com testes em microcontrolador. **C++**
+
+#### 💻 Como Dev Multiplataforma — DSM
+- **🌱 [EcoPoint](https://github.com/PhotonKrane/EcoPoint)** — Meu primeiro grande projeto da faculdade (fork). Plataforma para mapear pontos de coleta para doação e redistribuição de livros didáticos, acadêmicos e apostilas, com perfis Visitante, ONG e Administrador. **PHP / Laravel / Blade / MySQL**
+- **🛡️ [Sentinel_Project](https://github.com/PhotonKrane/Sentinel_Project)** — Meu primeiro site full-stack para um negócio, do backend ao frontend. **PHP / Laravel / Blade**
+- **🔐 [Lockam-Site](https://github.com/PhotonKrane/Lockam-Site)** — Site do projeto pessoal Lockam, conectado ao Lockam-Firmware. **Blade / Laravel**
+- **🌊 [AlertEnchentes](https://github.com/PhotonKrane/AlertEnchentes)** — Projeto para a Cientek, feira de ciências, sobre alerta de enchentes. **Kotlin**
+
+#### 📌 Projetos Gerais / Estudos
+- **📊 [Power-BI](https://github.com/PhotonKrane/Power-BI)** — Um dashboard simples para portfólio.
+- **📚 [Aula_Tabuada](https://github.com/PhotonKrane/Aula_Tabuada)** — Aula de HTML, CSS e JS, com um exercício de tabuada. **HTML / CSS / JS**
+- **🎨 [Atleta-Artista](https://github.com/PhotonKrane/Atleta-Artista)** — Atividade de Desenvolvimento Web I. **HTML**
 
 ---
 
