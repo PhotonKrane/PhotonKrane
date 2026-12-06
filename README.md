@@ -33,6 +33,16 @@ Minha trajetória começou no **mundo físico** — lidando com controle, sensor
 
 ---
 
+### ⭐ Projetos Principais
+
+- **💊 [MedicaBox_TCC](https://github.com/PhotonKrane/MedicaBox_TCC)** — Meu TCC do curso técnico em Mecatrônica: uma caixa organizadora de medicamentos com controle, sensores e aplicativo. **C++ / ESP32 / Arduino**
+- **🛡️ [Sentinel_Project](https://github.com/PhotonKrane/Sentinel_Project)** — Meu primeiro site full-stack para um negócio, do backend ao frontend. **PHP / Laravel / Blade**
+- **🔐 [Lockam-Site](https://github.com/PhotonKrane/Lockam-Site) + [Lockam-Firmware](https://github.com/PhotonKrane/Lockam-Firmware)** — Projeto pessoal de ponta a ponta: site e firmware conectados. **Blade / C++**
+- **🌊 [AlertEnchentes](https://github.com/PhotonKrane/AlertEnchentes)** — Projeto para a Cientek, feira de ciências, sobre alerta de enchentes. **Kotlin**
+- **💡 [Blink_Test](https://github.com/PhotonKrane/Blink_Test)** — Um retorno aos sistemas embarcados, com testes em microcontrolador. **C++**
+
+---
+
 ### 🛠️ Tecnologias e Ferramentas
 
 Organizei minha stack entre o que uso para **Automação/Embarcados** e **Desenvolvimento Web/Mobile**:
