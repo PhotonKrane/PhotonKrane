@@ -39,13 +39,10 @@ My journey started in the **physical world** — working with control, sensors, 
 
 #### ⚙️ As a Mechatronics Technician
 - **💊 [MedicaBox_TCC](https://github.com/PhotonKrane/MedicaBox_TCC)** — My final project for the Mechatronics technical course: a medication organizer box with control, sensors and an app. **C++ / ESP32 / Arduino**
-- **🔐 [Lockam-Firmware](https://github.com/PhotonKrane/Lockam-Firmware)** — Firmware for the personal Lockam project, connected to Lockam-Site. **C++**
 - **💡 [Blink_Test](https://github.com/PhotonKrane/Blink_Test)** — A return to embedded systems, with microcontroller tests. **C++**
 
 #### 💻 As a Multiplatform Developer — DSM
 - **🌱 [EcoPoint](https://github.com/PhotonKrane/EcoPoint)** — My first big university project (fork). A platform to map collection points for donation and redistribution of textbooks, academic books and study guides, with Visitor, NGO and Administrator profiles. **PHP / Laravel / Blade / MySQL**
-- **🛡️ [Sentinel_Project](https://github.com/PhotonKrane/Sentinel_Project)** — My first full-stack website for a business, from backend to frontend. **PHP / Laravel / Blade**
-- **🔐 [Lockam-Site](https://github.com/PhotonKrane/Lockam-Site)** — Website for the personal Lockam project, connected to Lockam-Firmware. **Blade / Laravel**
 - **🌊 [AlertEnchentes](https://github.com/PhotonKrane/AlertEnchentes)** — Project for Cientek, a science fair, about flood alerts. **Kotlin**
 
 #### 📌 General Projects / Studies
